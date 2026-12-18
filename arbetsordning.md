@@ -10,6 +10,7 @@
 (justerad 22 oktober 2025)
 (justerad 11 november 2025)
 (justerad 8 april 2026)
+(justerad 21 oktober 2026)
 
 ## KAPITEL I – ALLMÄNNA BESTÄMMELSER
 
@@ -145,6 +146,7 @@ Programchefen åligger att:
 - ansvara över anmälningar till evenemang
 - ansvara över bokningar av lokaler till evenemang
 - kontaktperson för föreningar inför samarbetsevenemang
+- fungera som medlem i Borgrådet
 
 **§ 16 Källarmästare**
 
@@ -153,6 +155,7 @@ Källarmästaren åligger att:
 - ansvara över matlagning, dukning och liknande praktiska detaljer på middagar
 - ansvara över värdar / värdinnor
 - se till att föreningens utrymmen hålls representabla
+- fungera som viceordförande i Borgrådet
 
 **§ 17 Näbbansvarig**
 
@@ -198,13 +201,13 @@ Framtidsplanen kan med fördel utnyttjas i utformningen av verksamhetsplanen fö
 
 **Sammansättning**
 
-Höstmötet tillsätter Datörer för följande verksamhetsår. Datörerna består av en (1) kernel
-(Ordförande) samt fyra (4) till åtta (8) komponenter (Medlemmar).
+Höstmötet tillsätter Datörer för följande verksamhetsår. Datörerna består av en (1) kernel (Ordförande), en (1) vicekernel (Viceordförande) samt fyra (4) till sju (7) komponenter (Medlemmar).
 
 **Uppgift**
 
-Datörerna ansvarar för föreningens datautrustning, samt administrerar föreningens servrar
-och hemsidor.
+Datörerna ansvarar för föreningens datautrustning, administrerar föreningens servrar samt sköter underhåll och utveckling av föreningens egna hemsidor och de hemsidor som föreningen administrerar för andra föreningar. Kernel leder och koordinerar Datörernas verksamhet, fördelar uppgifter mellan medlemmarna samt följer upp att utskottets uppgifter utförs. Vicekernel bistår kernel i ledningen och koordineringen av verksamheten och träder vid behov i kernels ställe.
+
+Datörerna beslutar om sin interna arbets- och ansvarsfördelning. Datörerna upprätthåller en gemensam kontaktväg för de föreningar vars hemsidor de administrerar och ser till att nödvändig dokumentation och kunskap finns tillgänglig inom utskottet för att verksamheten ska kunna fortgå när enskilda medlemmar är förhindrade.
 
 **§ 22 DaTes Idrottsklubb**
 
@@ -304,7 +307,7 @@ ordna exkursioner samt ordna föreningens företagsmässa.
 
     **Uppgift**
 
-    Värdarna/värdinnorna införskaffar och tillreder maten till föreningens middagar, samt sköter om påfyllning av kaffeförrådet, kylskåpet och dylikt.
+    Värdarna/värdinnorna införskaffar och tillreder maten till föreningens middagar, ansvarar för föreningens försäljning av förfriskningar och tilltugg, samt sköter om påfyllningen av kylskåpet och dylikt. Dessutom skall minst två (2) värdar/värdinnor söka in till Borgrådet
 
 6. **Titeenit**
 
