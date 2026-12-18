@@ -3,6 +3,7 @@
 *(Antaget på medlemsmötet 8.4.2022)*
 *(Justerat på föreningsmötet 22.10.2025)*
 *(Justerat på föreningsmötet 4.8.2026)*
+*(Justerat på höstmöte 21.10.2026)*
 
 ## Kapitel I - Allmänna bestämmelser
 
@@ -57,3 +58,20 @@ förtroendeuppdraget inom föreningen.
 Endast sittande samt tidigare styrelsemedlemmar i föreningen äger rätten att bära denna pin.
 
 <img src="images/styrelsepins.png" width="70%" alt="Symbolen på styrelsepinsens åtsida">
+
+#### § 7 Bite
+
+Bite är ett halarmärke som tilldelas de gulnäbbar som under sitt första studieår aktivt deltagit i föreningens verksamhet och därigenom tagit sina första steg in i DaTes gemenskap. Syftet med märket är att uppmuntra nya medlemmar att bekanta sig med föreningen, dess traditioner och dess medlemmar redan från början av sina studier. Bite kan under samma år tilldelas flera gulnäbbar.
+
+För att erhålla Bite ska gulnäbben under sitt första studieår, före mössutdelningen på wappen, ha uppfyllt minst fem (5) av följande sju (7) krav:
+1. Sytt fast minst 25 halarmärken på sin halare.
+2. Ställt upp i ett föreningsval.
+3. Bidragit till upDaTe.
+4. Deltagit i tre (3) av D.I.K:s eller ASK:s evenemang.
+5. Deltagit på Funkkispresentationen.
+6. Löst en CTF eller placerat sig top 3 i ett av föreningens hackatons.
+7. Deltagit på åtta (8) DaTe evenemang.
+
+Kraven förtecknas på en separat sida som bifogas i gulnäbbspasset. Uppfyllda krav kvitteras av en styrelsemedlem. Sidan är i övrigt fristående från gulnäbbspasset, och märket förutsätter att passets obligatoriska del är avklarat.
+
+Bite tilldelas samtliga gulnäbbar som uppfyller kraven och delas ut vid mössutdelningen under wappen av föreningens ordförande eller näbbansvarige. Märket kan tilldelas samma person endast en gång, och endast den som tilldelats märket äger rätten att bära det. Märket kan inte förtjänas i efterhand.
